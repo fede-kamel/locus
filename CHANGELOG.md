@@ -8,6 +8,8 @@ policy.
 
 ## [Unreleased]
 
+## [6.9.0] - 2026-11-30
+
 ### Added
 
 - **Two things a model can tell, or learn from, the loop**, for a model that
