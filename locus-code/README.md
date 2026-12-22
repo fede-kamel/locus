@@ -370,3 +370,5 @@ Copyright (c) 2026 Oracle and/or its affiliates.
 
 Released under the Universal Permissive License v1.0 as shown at
 <https://oss.oracle.com/licenses/upl/>.
+
+<!-- A branch cut before the pipeline, to see that its checks still start. Not for merging. -->
